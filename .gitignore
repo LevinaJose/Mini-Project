@@ -1,0 +1,10 @@
+# Ignore node modules
+node_modules/
+
+# Ignore Python virtual environments
+venv/
+
+# Ignore environment variables
+.env
+.env.local
+.env.*.local
